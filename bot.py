@@ -6,7 +6,7 @@ from flask import Flask, render_template_string
 
 app = Flask(__name__)
 
-TELEGRAM_BOT_TOKEN = "9092596232:AAEklRLbjlhSXufDLQzjtZgaFbtXFjGR5M4"
+TELEGRAM_BOT_TOKEN = "9182932713:AAEa7wWfF-pcn21vdR6Ycp2-lGA8iDnguks"
 TELEGRAM_CHAT_ID = "5067711859"
 
 detected_coins = []
